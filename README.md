@@ -67,3 +67,7 @@ Each problem folder contains:
 - **Handle edge cases** - But don't over-engineer
 - **Clean code** - Readable, maintainable, well-organized
 - **Check hints.md** if you get stuck
+
+## Using an LLM
+
+Get your tests passing on your own first. Once they pass, an LLM is a great tool for reviewing your solution — ask it whether your approach is idiomatic, whether there are edge cases you missed, or how it would have solved the problem differently. Using it before you have a working solution robs you of the practice.
