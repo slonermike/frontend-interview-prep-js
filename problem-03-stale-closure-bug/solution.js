@@ -90,10 +90,9 @@ class NotificationBatcher {
 function setupButtonHandlers(buttons) {
   const handlers = [];
 
-  // TODO: Create handlers that each correctly capture their own index
+  // TODO: Fix the closure bug so each handler captures its own index
   for (var i = 0; i < buttons.length; i++) {
     handlers.push(() => {
-      // TODO: This will have a bug - fix it
       console.log(`Button ${i} clicked`);
       return i;
     });

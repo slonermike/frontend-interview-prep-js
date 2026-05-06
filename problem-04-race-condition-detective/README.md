@@ -1,6 +1,6 @@
 # Problem 04: Race Condition Detective
 
-## Difficulty: Medium-Hard | Time Target: 30-35 minutes
+## Difficulty: Medium-Hard
 
 ## Type: Code Interpretation & Debugging
 

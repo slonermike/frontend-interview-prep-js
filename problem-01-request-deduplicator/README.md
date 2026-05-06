@@ -1,6 +1,6 @@
 # Problem 01: Request Deduplicator
 
-## Difficulty: Medium | Time Target: 25-30 minutes
+## Difficulty: Medium
 
 ---
 

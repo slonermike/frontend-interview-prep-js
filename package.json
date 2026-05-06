@@ -1,7 +1,7 @@
 {
   "name": "frontend-interview-prep",
   "version": "1.0.0",
-  "description": "Senior Frontend Engineer - CodeSignal Practice Problems",
+  "description": "Frontend JavaScript interview prep problems",
   "scripts": {
     "test": "jest",
     "test:watch": "jest --watch",
@@ -24,7 +24,7 @@
     "interview-prep",
     "javascript",
     "frontend",
-    "codesignal"
+    "interview-prep"
   ],
   "author": "",
   "license": "MIT",

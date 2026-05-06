@@ -1,6 +1,6 @@
 # Problem 03: Stale Closure Bug
 
-## Difficulty: Medium | Time Target: 25-30 minutes
+## Difficulty: Medium
 
 ## Type: Code Interpretation & Debugging
 

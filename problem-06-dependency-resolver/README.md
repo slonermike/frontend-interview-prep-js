@@ -1,6 +1,6 @@
 # Problem 06: Dependency Resolver
 
-## Difficulty: Hard | Time Target: 30-35 minutes
+## Difficulty: Hard
 
 ---
 

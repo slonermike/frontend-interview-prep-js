@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Frontend Engineer - CodeSignal Practice Test Runner
+# Frontend JavaScript Interview Prep - Test Runner
 
 set -e
 
@@ -12,14 +12,14 @@ BLUE='\033[0;34m'
 NC='\033[0m' # No Color
 
 echo -e "${BLUE}========================================${NC}"
-echo -e "${BLUE}  Frontend Engineer CodeSignal Practice${NC}"
+echo -e "${BLUE}  Frontend JavaScript Interview Prep${NC}"
 echo -e "${BLUE}========================================${NC}"
 echo ""
 
 # Check if node_modules exists
 if [ ! -d "node_modules" ]; then
     echo -e "${YELLOW}Installing dependencies...${NC}"
-    yarn install
+    npm install
     echo ""
 fi
 
@@ -48,23 +48,23 @@ if [[ "$1" =~ ^[0-9]+$ ]]; then
     shift
     echo -e "${GREEN}Running tests for Problem ${PROBLEM_NUM}...${NC}"
     echo ""
-    yarn jest "problem-0*${PROBLEM_NUM}" "$@" || true
+    npm test -- "problem-0*${PROBLEM_NUM}" "$@" || true
 elif [ "$1" == "--watch" ]; then
     echo -e "${GREEN}Running all tests in watch mode...${NC}"
     echo ""
-    yarn jest --watch
+    npm run test:watch
 elif [ "$1" == "--verbose" ]; then
     echo -e "${GREEN}Running all tests with verbose output...${NC}"
     echo ""
-    yarn jest --verbose
+    npm run test:verbose
 elif [ "$1" == "--coverage" ]; then
     echo -e "${GREEN}Running all tests with coverage...${NC}"
     echo ""
-    yarn jest --coverage
+    npm test -- --coverage
 else
     echo -e "${GREEN}Running all tests...${NC}"
     echo ""
-    yarn jest "$@" || true
+    npm test -- "$@" || true
 fi
 
 echo ""

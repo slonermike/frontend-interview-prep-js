@@ -1,6 +1,6 @@
 # Problem 05: Event Aggregator
 
-## Difficulty: Medium | Time Target: 25-30 minutes
+## Difficulty: Medium
 
 ---
 

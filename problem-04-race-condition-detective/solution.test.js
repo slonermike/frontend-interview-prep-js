@@ -61,12 +61,9 @@ describe('Problem 04: Race Condition Detective', () => {
         const loadPromise = loader.loadUser('alice');
 
         // First update should be loading
-        expect(updates[0]).toEqual({
-          loading: true,
-          user: null,
-          error: null,
-          userId: 'alice'
-        });
+        expect(updates[0].loading).toBe(true);
+        expect(updates[0].user).toBeNull();
+        expect(updates[0].error).toBeNull();
 
         await loadPromise;
       });

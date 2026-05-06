@@ -1,6 +1,6 @@
 # Problem 08: Debounced Search
 
-## Difficulty: Medium | Time Target: 25-30 minutes
+## Difficulty: Medium
 
 ---
 

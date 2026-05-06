@@ -1,6 +1,6 @@
 # Problem 02: LRU Cache
 
-## Difficulty: Medium | Time Target: 30-35 minutes
+## Difficulty: Medium
 
 ---
 
