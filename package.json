@@ -1,0 +1,44 @@
+{
+  "name": "frontend-interview-prep",
+  "version": "1.0.0",
+  "description": "Senior Frontend Engineer - CodeSignal Practice Problems",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:verbose": "jest --verbose",
+    "test:1": "jest problem-01",
+    "test:2": "jest problem-02",
+    "test:3": "jest problem-03",
+    "test:4": "jest problem-04",
+    "test:5": "jest problem-05",
+    "test:6": "jest problem-06",
+    "test:7": "jest problem-07",
+    "test:8": "jest problem-08",
+    "test:9": "jest problem-09",
+    "test:10": "jest problem-10",
+    "test:11": "jest problem-11",
+    "test:12": "jest problem-12",
+    "test:13": "jest problem-13"
+  },
+  "keywords": [
+    "interview-prep",
+    "javascript",
+    "frontend",
+    "codesignal"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "verbose": true,
+    "testMatch": [
+      "**/*.test.js"
+    ],
+    "collectCoverageFrom": [
+      "**/solution.js"
+    ]
+  }
+}

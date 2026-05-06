@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Test coverage
+coverage/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Optional: Don't commit your solutions until you're done
+# Uncomment these lines if you want to track progress without spoilers
+# **/solution.js
+# !**/solution.js.template
